@@ -34,5 +34,5 @@ Cette étape est elle aussi divise en plusieurs sous étapes:
 * Programmation : cette étape ce chevauche avec les tests et consiste a implémenter les différents user stories de notre backlogs. Cette phase sera étale sur plusieurs sprints.
 * Test end to end.
 
-#### 4. Rédaction des rapports(22/05/2021 -05/06/2021) : Mise a jour de la doc finale  
+#### 4. Rédaction des rapports(22/05/2021 -05/06/2021) : Mise a jour de la doc final  
 
