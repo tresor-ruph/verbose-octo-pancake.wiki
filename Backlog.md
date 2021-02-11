@@ -45,31 +45,37 @@ L'organisateur de l'évènement peux consulter les messages de son audience sur 
 <summary>Détails</summary>
 <br>
 </details> 
+
 #### US6- En tant que présentateur, j’aimerais pouvoir partager le support dès mes prestations à mon audience.
 <details>
 <summary>Détails</summary>
 <br>
 </details> 
+
 #### US7- En tant que membre de l’audience, j’aimerais pouvoir télécharger les diapositives de la conférence si disponible.
 <details>
 <summary>Détails</summary>
 <br>
 </details> 
+
 #### US8- En tant que présentateur, j’aimerais recevoir une note pour chaque présentation basée sur les données de mes utilisateurs.
 <details>
 <summary>Détails</summary>
 <br>
 </details> 
+
 #### US9- En tant que présentateur j’aimerais créer des quiz permettant d'évaluer mon audience.
 <details>
 <summary>Détails</summary>
 <br>
 </details> 
+
 #### US10- En tant que membre de l'audience, j'aimerais pourvoir répondre au quiz en lien avec la présentation que je suis.
 <details>
 <summary>Détails</summary>
 <br>
 </details> 
+
 #### US11- En tant que présentateur, j'aimerais pourvoir consulter l'historique de mes activités. 
 <details>
 <summary>Détails</summary>
