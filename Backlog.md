@@ -1,28 +1,73 @@
 ## <u>Différentes user stories détaillées</u>
 
 #### US1- En tant que présentateur j’aimerais pouvoir créer des événements associés à ma conférence et inviter mon audience à l’aide d’un code texte ou QR afin qu’il puisse donner son opinion.
+<details>
+<summary>Détails</summary>
+<br>
+Lorsque l'utilisateur se connecte a son espace personnel. Il a la possibilité de créer un évènement a l'aide d'un bouton s'y trouvant. Des lors il pourra remplir un petit formulaire ou il renseigne notamment le Titre de son évènement. Une fois que c'est fais il clique sur un bouton termine et alors un code d'accès est généré ainsi que un code QR permettant a celui ci d'inviter des gens a son évènement
+</details>
 
-
+***
 
 #### US2- En tant que présentateur, j’aimerais pouvoir recevoir la réaction de mon audience.
+<details>
+<summary>Détails</summary>
+<br>
+</details> 
 
+***
 
 #### US3- En tant que membre de l’audience, j’aimerais pouvoir faire part de ma réaction.
+<details>
+<summary>Détails</summary>
+<br>
+</details> 
+
+***
 
 #### US4- En tant que présentateur, j’aimerais lire les commentaires de ma présentation laissés par mon audience afin de savoir précisément ce qui s’est bien passé ou pas.
+<details>
+<summary>Détails</summary>
+<br>
+
+L'organisateur de l'évènement peux consulter les messages de son audience sur le même écran ou ce trouve les graphique des réactions. L'écran est divise en 2 partie lorsque l'utilisateur clique sur l'onglet de discussion. Le messages arrivent en temps réel directement après que le commentaire a été fait. Etant donné que les commentaire doivent être anonyme, des identifiants sont généré aléatoirement pour chaque membre de l'audience.
+</details> 
+
+***
 
 #### US5- En tant que membre de l’audience, j’aimerais laisser des commentaires en lien avec la conférence que je suis.
-
+<details>
+<summary>Détails</summary>
+<br>
+</details> 
 #### US6- En tant que présentateur, j’aimerais pouvoir partager le support dès mes prestations à mon audience.
-
+<details>
+<summary>Détails</summary>
+<br>
+</details> 
 #### US7- En tant que membre de l’audience, j’aimerais pouvoir télécharger les diapositives de la conférence si disponible.
-
+<details>
+<summary>Détails</summary>
+<br>
+</details> 
 #### US8- En tant que présentateur, j’aimerais recevoir une note pour chaque présentation basée sur les données de mes utilisateurs.
-
+<details>
+<summary>Détails</summary>
+<br>
+</details> 
 #### US9- En tant que présentateur j’aimerais créer des quiz permettant d'évaluer mon audience.
-
+<details>
+<summary>Détails</summary>
+<br>
+</details> 
 #### US10- En tant que membre de l'audience, j'aimerais pourvoir répondre au quiz en lien avec la présentation que je suis.
-
+<details>
+<summary>Détails</summary>
+<br>
+</details> 
 #### US11- En tant que présentateur, j'aimerais pourvoir consulter l'historique de mes activités. 
-
+<details>
+<summary>Détails</summary>
+<br>
+</details> 
 
