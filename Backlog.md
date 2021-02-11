@@ -21,6 +21,7 @@ Lorsque l'utilisateur se connecte a son espace personnel. Il a la possibilité d
 <details>
 <summary>Détails</summary>
 <br>
+L'utilisateur clique sur le lien fournis pas l'organisateur de l'évènement et est redirige vers une page ou nous avons 5 emogi. Chaque emogi represente une humeur et l'utilisateur peux choisir une emogi en
 </details> 
 
 ***
@@ -30,9 +31,9 @@ Lorsque l'utilisateur se connecte a son espace personnel. Il a la possibilité d
 <summary>Détails</summary>
 <br>
 
-L'organisateur de l'évènement peux consulter les messages de son audience sur le même écran ou se trouve les graphiques des réactions. L'écran ce divise en 2 parties lorsque l'utilisateur clique sur l'onglet de discussion. Le messages arrivent en temps réel directement après que le commentaire a été fait. Etant donné que les commentaire doivent être anonyme, des identifiants sont généré aléatoirement pour chaque commentaire.
+L'organisateur de l'évènement peut consulter les messages de son audience sur le même écran où se trouvent les graphiques des réactions. L'écran se divise en 2 parties lorsque l'utilisateur clique sur l'onglet de discussion. Les messages arrivent en temps réel directement après que le commentaire a été fait. Étant donné que les commentaires doivent être anonymes, des identifiants sont générés aléatoirement pour chaque commentaire.
 >Critère de validation:<br>    
-    - L'organisateur peux recevoir les messages de son audience.<br>
+    - L'organisateur peut recevoir les messages de son audience.<br>
     - Des identifiants aléatoire sont généré pour chaque commentaire<br> 
 
 
@@ -44,6 +45,13 @@ L'organisateur de l'évènement peux consulter les messages de son audience sur 
 <details>
 <summary>Détails</summary>
 <br>
+
+Les utilisateurs peuvent accéder à un salon de messagerie en appuyant sur xxxx ou ils peuvent donc rédiger leurs messages. chaque utilisateur à un nombre limite de message et chaque message est limite à 300 caractères. L'utilisateur ne peut pas consulter les messages laisse par d'autres utilisateurs mais peut consulter les messages qu'il avait déjà laissé.
+>critère de validation:<br>
+    -l'utilisateur peut laisser un message.<br>
+    -Chaque message est limite a 300 caractère<br>
+    -L'utilisateur peut consulter uniquement les messages qu'il a lui même envoyé
+
 </details> 
 
 #### US6- En tant que présentateur, j’aimerais pouvoir partager le support dès mes prestations à mon audience.
