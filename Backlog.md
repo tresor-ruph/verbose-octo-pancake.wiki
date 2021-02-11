@@ -30,7 +30,12 @@ Lorsque l'utilisateur se connecte a son espace personnel. Il a la possibilité d
 <summary>Détails</summary>
 <br>
 
-L'organisateur de l'évènement peux consulter les messages de son audience sur le même écran ou ce trouve les graphique des réactions. L'écran est divise en 2 partie lorsque l'utilisateur clique sur l'onglet de discussion. Le messages arrivent en temps réel directement après que le commentaire a été fait. Etant donné que les commentaire doivent être anonyme, des identifiants sont généré aléatoirement pour chaque membre de l'audience.
+L'organisateur de l'évènement peux consulter les messages de son audience sur le même écran ou se trouve les graphiques des réactions. L'écran ce divise en 2 parties lorsque l'utilisateur clique sur l'onglet de discussion. Le messages arrivent en temps réel directement après que le commentaire a été fait. Etant donné que les commentaire doivent être anonyme, des identifiants sont généré aléatoirement pour chaque commentaire.
+>Critère de validation:<br>    
+    - L'organisateur peux recevoir les messages de son audience.<br>
+    - Des identifiants aléatoire sont généré pour chaque commentaire<br> 
+
+
 </details> 
 
 ***
