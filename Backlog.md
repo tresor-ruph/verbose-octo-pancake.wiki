@@ -4,7 +4,12 @@
 <details>
 <summary>Détails</summary>
 <br>
-Lorsque l'utilisateur se connecte a son espace personnel. Il a la possibilité de créer un évènement a l'aide d'un bouton s'y trouvant. Des lors il pourra remplir un petit formulaire ou il renseigne notamment le Titre de son évènement. Une fois que c'est fais il clique sur un bouton termine et alors un code d'accès est généré ainsi que un code QR permettant a celui ci d'inviter des gens a son évènement
+Lorsque l'utilisateur se connecte a son espace personnel. Il a la possibilité de créer un évènement a l'aide d'un bouton "créer un évènement". Des lors il devra renseigner le Titre de son évènement. Une fois que c'est fais il clique sur un bouton termine et alors un code d'accès est généré ainsi que un code QR permettant a celui ci d'inviter des gens a son évènement
+
+>Critère de validation:<br>    
+    - L'utilisateur peut générer un code QR pour son évènement.<br>
+    - L'utilisateur peut générer un code d'accès pour son évènement<br> 
+
 </details>
 
 ***
@@ -13,7 +18,15 @@ Lorsque l'utilisateur se connecte a son espace personnel. Il a la possibilité d
 <details>
 <summary>Détails</summary>
 <br>
-</details> 
+ 
+L'organisateur de l'évènement dispose de plusieurs graphique permettant de visualiser la réaction de son audience. 4 mode sont proposé. graphique en ligne, histogramme, diagramme à bandes, diagramme circulaire. Ceux-ci permettent de visualiser les réactions en fonction du temps ou les visualiser sous une gamme de valeurs et l'utilisateur peux basculer d'un mode a un autre quand bon lui semble. Les graphique doivent se mettre a jour en temps réels
+Nous avons des:<br>
+
+>Critère de validation:<br>    
+    - L'utilisateur peut visualiser les données graphiquement.<br>
+    - L'utilisateur peut basculer d'un graph a un autre<br> 
+
+</details>
 
 ***
 
@@ -21,7 +34,7 @@ Lorsque l'utilisateur se connecte a son espace personnel. Il a la possibilité d
 <details>
 <summary>Détails</summary>
 <br>
-L'utilisateur clique sur le lien fournis pas l'organisateur de l'évènement et est redirige vers une page ou nous avons 5 emogi. Chaque emogi represente une humeur et l'utilisateur peux choisir une emogi en
+
 </details> 
 
 ***
