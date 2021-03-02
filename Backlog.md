@@ -59,7 +59,7 @@ L'organisateur de l'évènement peut consulter les messages de son audience sur 
 <summary>Détails</summary>
 <br>
 
-Les utilisateurs peuvent accéder à un salon de messagerie en appuyant sur xxxx ou ils peuvent donc rédiger leurs messages. chaque utilisateur à un nombre limite de message et chaque message est limite à 300 caractères. L'utilisateur ne peut pas consulter les messages laisse par d'autres utilisateurs mais peut consulter les messages qu'il avait déjà laissé.
+Les utilisateurs peuvent accéder à un salon de messagerie en ce rendant sur l'onglet commentaire ou ils peuvent donc rédiger leurs messages. chaque utilisateur à un nombre limite de message et chaque message est limite à 300 caractères. L'utilisateur ne peut pas consulter les messages laisse par d'autres utilisateurs mais peut consulter les messages qu'il avait déjà laissé.
 >critère de validation:<br>
     -l'utilisateur peut laisser un message.<br>
     -Chaque message est limite a 300 caractère<br>
@@ -71,6 +71,11 @@ Les utilisateurs peuvent accéder à un salon de messagerie en appuyant sur xxxx
 <details>
 <summary>Détails</summary>
 <br>
+L'utilisateur peut partager les supports des ces présentations en cliquant sur un boutons partager. Tout les utilisateurs participant a l'évènement reçoivent une notification et peuvent télécharger le support depuis on onglet adéquat(voir US7)
+
+>critère de validation:<br>
+  - L'utilisateur peut générer un lien pour partager le support de ca présentation
+  - Les membres de l'audience sont notifie lorsqu'un support est partage
 </details> 
 
 #### US7- En tant que membre de l’audience, j’aimerais pouvoir télécharger les diapositives de la conférence si disponible.
