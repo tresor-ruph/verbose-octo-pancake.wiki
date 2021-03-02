@@ -67,16 +67,22 @@ Les utilisateurs peuvent accéder à un salon de messagerie en ce rendant sur l'
 
 </details> 
 
+***
+
 #### US6- En tant que présentateur, j’aimerais pouvoir partager le support dès mes prestations à mon audience.
 <details>
 <summary>Détails</summary>
 <br>
-L'utilisateur peut partager les supports des ces présentations en cliquant sur un boutons partager. Tout les utilisateurs participant a l'évènement reçoivent une notification et peuvent télécharger le support depuis on onglet adéquat(voir US7)
+L'utilisateur peut partager les supports des ces présentations en cliquant sur un boutons partager. Tout les utilisateurs participant a l'évènement reçoivent une notification et peuvent télécharger le support depuis on onglet adéquat(voir US7)<br>
 
 >critère de validation:<br>
-  - L'utilisateur peut générer un lien pour partager le support de ca présentation
-  - Les membres de l'audience sont notifie lorsqu'un support est partage
+    -L'utilisateur peut générer un lien pour partager le support de ca présentation<br>
+    -Les membres de l'audience sont notifie lorsqu'un support est partage<br>
+
+
 </details> 
+
+***
 
 #### US7- En tant que membre de l’audience, j’aimerais pouvoir télécharger les diapositives de la conférence si disponible.
 <details>
