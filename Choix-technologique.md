@@ -20,11 +20,12 @@
 * Mysql 
 
 Le principal critère de sélection de MySQL comme base de données pour notre projet est son côté relationnelle car il existe beaucoup de liens entre les différentes tables de notre base de données. MySQL fournit des éléments permettant de traiter et manipuler de manière efficiente nos données.  
+Mysql a aussi l'avantage d'etre gratuit contrairement a oracle qui propose des fonctionnalité limite dans ca version gratuite
 
 
 * Firetore 
 
-Firebase possède 2 base de données mais seul firestore sera utilise pour ce projet. Contrairement a mysql, firestore n'est pas une base de donnée relationnel. La raison principal pour laquelle je vais utiliser cette base de donner du au faite qu'il est possible d'observer notre base de donne et mettre a jour notre appli directement en fonction des mortifications effectue dans celle ci. Cette fonctionnalité est indispensable pour notre applis vu que j'ai beaucoup de chose qui doivent ce passer en temps réel.
+En plus de mysql firestore fournis pas firebase nous sera aussi d'une grande utilité. Firestore nous permet d'observer notre base de donne et mettre à jour notre appli directement en fonction des mortifications effectueé dans celle ci. Cette fonctionnalité est indispensable pour notre applis vu que j'ai beaucoup de chose qui doivent ce passer en temps réel.
 
 ## Firebase
 * En plus de firestore, firebase fournis d'autres services très intéressante qui nous serons utile pour cette appli. (par exemple authentification avec google, Facebook etc)
