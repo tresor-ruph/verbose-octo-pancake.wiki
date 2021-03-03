@@ -6,22 +6,25 @@
   J'ai opter pour le framework react js en front-end pour les raisons suivantes: <br>
 
 
-    *  L'encapsulation de code HTML dans du JavaScript contribuera à produire un code robuste. Le langage JSX est la principal raison pour laquelle nous avons choisis react js a la place de vue.js
+    *  L'encapsulation de code HTML dans du Javascript contribuera à produire un code robuste. Le langage JSX est la principale raison pour laquelle nous avons choisie react js à la place de vue js qui utilise plutot des templates.
     *  La rapidité du rendu fait partie des fonctionnalités-phares de React et lui donne un avantage certain sur d'autres technologies. Cette technologie embarque des méthodes de réduction du nombre d'opérations sur le DOM, ainsi que d'optimisation et d'accélération du processus de mise à jour 
-     *  React js est très demandé sur le marche de l'emploi et donc faire ce projet en react js me sera plus bénéfique professionnellement
+     *  React js est très demandé sur le marché de l'emploi et donc faire ce projet en react js me sera plus bénéfique professionnellement
+     *  Contrairement à Angular de donne déjà une structure bien définie, Une application react est beaucoup plus customisable.
 
 
 ## Back-end
 * Permettre de coder en full stack javascript
-* Aussi Très demande sur le marche de l'emploi
+* Aussi Très demande sur le marché de l'emploi
+* Grande communauté
 
 
 ## Base de données
 * Mysql 
 
-Le principal critère de sélection de MySQL comme base de données pour notre projet est son côté relationnelle car il existe beaucoup de liens entre les différentes tables de notre base de données. MySQL fournit des éléments permettant de traiter et manipuler de manière efficiente nos données.  
-Mysql a aussi l'avantage d'etre gratuit contrairement a oracle qui propose des fonctionnalité limite dans ca version gratuite
+* Le principal critère de sélection de MySQL comme base de données pour notre projet est son côté relationnel car il existe beaucoup de liens entre les différentes tables de notre base de données. MySQL fournit des éléments permettant de traiter et manipuler de manière efficiente nos données.<br>  
+* Mysql a aussi l'avantage d'être gratuit contrairement a oracle qui propose des fonctionnalité limite dans ca version gratuite<br>
 
+ 
 
 * Firetore 
 
